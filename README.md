@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0739-daily-temperatures) |
+| [0848-shifting-letters](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0848-shifting-letters) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0877-stone-game) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0709-to-lower-case) |
+| [0848-shifting-letters](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0856-score-of-parentheses) |
 | [0859-buddy-strings](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0859-buddy-strings) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -463,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0724-find-pivot-index) |
+| [0848-shifting-letters](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/0848-shifting-letters) |
 | [1004-max-consecutive-ones-iii](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/Yuvi4242/LeetCode_Solverr/tree/master/1480-running-sum-of-1d-array) |
